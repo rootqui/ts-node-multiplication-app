@@ -1,0 +1,12 @@
+node_modules/
+dist/
+outputs/
+.env
+.env.*
+*.key
+*.pem
+*.cert
+logs/
+*.log
+.DS_Store
+coverage/

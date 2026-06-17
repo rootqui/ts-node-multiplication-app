@@ -1,0 +1,7 @@
+minimumReleaseAge: 30240
+blockExoticSubdeps: true
+trustPolicy: "no-downgrade"
+saveExact: true
+dangerouslyAllowAllBuilds: false
+allowBuilds:
+  - esbuild
